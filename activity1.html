@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>MY DIGITAL ZOO MANAGER</title>
+        <style>
+            body{
+                font-family:monospace;
+                background:green;
+                text-align: center;
+                padding:4opx;
+            }
+            h1{
+                color:black;
+            }
+            #zoo{
+                border:5px solid black;
+                width:350px;
+                margin:17px;
+                padding:13px;
+                border-radius:11px;
+                background:white ;
+            }
+            .zone{
+                border:3px solid green;
+                margin:8px;
+                padding:10px 9px 11px;
+                border-radius:8px ;
+                text-align:left;
+            }
+            button{
+                background-color:green;
+                color:white;
+                padding:11px 22px;
+                border:non;
+                border-radius:21px ;
+                cursor:pointer;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>MY ZOO MANAGER</h1>
+        <p>Use javascript and DOM to add animals to the cage.</p>
+        <div id="zoo">
+            <div class="zone">ZONE1:<span id="zone1"></span></div>
+            <div class="zone">ZONE2:<span id="zone2"></span></div>
+            <div class="zone">ZONE3:<span id="zone3"></span></div>
+            <div class="zone">ZONE4:<span id="zone4"></span></div>
+            <div class="zone">ZONE5:<span id="zone5"></span></div>
+            <div class="zone">ZONE6:<span id="zone6"></span></div>
+            <div class="zone">ZONE7:<span id="zone7"></span></div>
+            <div class="zone">ZONE8:<span id="zone8"></span></div>
+            <div class="zone">ZONE9"<span id="zone9"></span></div>
+            <div class="zone">ZONE10:<span id="zone10"></span></div>
+            <div class="zone">Total animal:<span id="Total"></span></div>
+        </div>
+        <br>
+        <button onclick="openzoo()">open the zoo!</button>
+        <p id="zoostatus"></p>
+        <script>
+            function openzoo(){
+               document.getElementById("zone1").innerHTML="Tiger";
+               document.getElementById("zone2").innerHTML = "Lion";
+               document.getElementById("zone3").innerHTML = "Alligator";
+                document.getElementById("zone4").innerHTML = "Fox";
+                document.getElementById("zone5").innerHTML = "Wolf";
+                document.getElementById("zone6").innerHTML = "Elephant";
+                document.getElementById("zone7").innerHTML = "White Tiger";
+                document.getElementById("zone8").innerHTML = "hippopotamus";
+                document.getElementById("zone9").innerHTML = "crocodile";
+                document.getElementById("zone10").innerHTML = "Snake";
+               document.getElementById("Total").innerHTML = "10";
+               document.getElementById("zoo").style.backgroundColor="lightgreen"
+               document.getElementById("zoostatus").innerHTML = document.title + "is now open";
+               
+            }
+
+        </script>
+    </body>
+</html>
